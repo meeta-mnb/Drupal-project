@@ -1,0 +1,15 @@
+{
+  "name": "Drupal + DDEV",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/ddev/ddev/install-ddev:latest": {}
+  },
+  "portsAttributes": {
+    "8080": { "label": "Drupal (http)" },
+    "8027": { "label": "Mailpit" },
+    "3306": { "label": "Database" }
+  },
+  "hostRequirements": { "cpus": 4 },
+  "postCreateCommand": "ddev debug download-images"
+}
