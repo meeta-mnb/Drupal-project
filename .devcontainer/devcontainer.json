@@ -12,4 +12,4 @@
   },
   "hostRequirements": { "cpus": 4 },
   "postCreateCommand": "ddev debug download-images"
-}
+} 
